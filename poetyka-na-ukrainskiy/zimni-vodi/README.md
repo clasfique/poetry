@@ -4,7 +4,7 @@
 
 ***
 
-<figure><img src="../.gitbook/assets/image (1).png" alt="" width="270"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1).png" alt="" width="270"><figcaption></figcaption></figure>
 
 \
 Тремтить вона - душа\

@@ -1,6 +1,6 @@
 # MY MASTERS, AWAKEN!
 
-<figure><img src=".gitbook/assets/photo_2025-01-15_00-43-40.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/photo_2025-01-15_00-43-40.jpg" alt=""><figcaption></figcaption></figure>
 
 ***
 

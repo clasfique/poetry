@@ -2,7 +2,7 @@
 
 ***
 
-<figure><img src=".gitbook/assets/photo_2025-02-01_01-49-19.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/photo_2025-02-01_01-49-19.jpg" alt=""><figcaption></figcaption></figure>
 
 Зорі я вже й не бачу\
 Лісна феєрія в душі ігра\
